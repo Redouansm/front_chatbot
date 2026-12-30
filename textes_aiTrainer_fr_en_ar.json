@@ -1,0 +1,41 @@
+{
+  "fr": {
+    "title": "Assistant AI",
+    "subtitle": "Assistant conversationnel",
+    "welcome": "Bonjour ! Je réponds sur vos données (missions, anomalies, bâtiments), sur l'utilisation de l'application et sur le contenu des rapports, avec les pages. Pour un rapport, donnez-moi le nom de sa mission ou écrivez « dernier rapport ».",
+    "thinking": "Réflexion en cours…",
+    "inputPlaceholder": "Posez votre question…",
+    "sendAria": "Envoyer",
+    "openAria": "Ouvrir Assistant AI",
+    "closeAria": "Fermer Assistant AI",
+    "resetAria": "Nouvelle conversation",
+    "expandAria": "Agrandir le panneau",
+    "collapseAria": "Réduire le panneau"
+  },
+  "en": {
+    "title": "AI assistant",
+    "subtitle": "Conversationnal assistant",
+    "welcome": "Hello! I answer questions about your data (missions, anomalies, buildings), how to use the application and the content of reports. I reply in French.",
+    "thinking": "Thinking...",
+    "inputPlaceholder": "Ask your question...",
+    "sendAria": "Send",
+    "openAria": "Open AI assistant",
+    "closeAria": "Close AI assistant",
+    "resetAria": "New conversation",
+    "expandAria": "Expand panel",
+    "collapseAria": "Shrink panel"
+  },
+  "ar": {
+    "title": "مساعد الذكاء الاصطناعي",
+    "subtitle": "مساعد المحادثة",
+    "welcome": "مرحبًا! أجيب عن بياناتك (المهام، العيوب، المباني)، وعن استخدام التطبيق ومحتوى التقارير. أجيب باللغة الفرنسية.",
+    "thinking": "جارٍ التفكير...",
+    "inputPlaceholder": "اكتب سؤالك...",
+    "sendAria": "إرسال",
+    "openAria": "فتح مساعد الذكاء الاصطناعي",
+    "closeAria": "إغلاق مساعد الذكاء الاصطناعي",
+    "resetAria": "محادثة جديدة",
+    "expandAria": "تكبير اللوحة",
+    "collapseAria": "تصغير اللوحة"
+  }
+}
